@@ -19,7 +19,7 @@ The Scope property allows simple filtering during backup and/or restore using a 
 
 The MaximumIndex is used for commands that have an index. A MaximumIndex of -1 indicates there is no index used in the command.
 
-The Recipes restore command requires a hack as the GET command returns a few calculated fields that cannot be sent back in the SET command.
+The Recipes restore command requires a hack as the GET command returns a few calculated fields that cannot be sent back in the SET command. The below line splits and joins a subset of fields (0-22) on Recipe restores:
 
 `if ($restoreCommand.Name -eq "Recipes") { $line = (($line -split"`t")[0..22]) -join "`t" }`
 
