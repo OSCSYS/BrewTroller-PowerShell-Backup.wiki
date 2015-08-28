@@ -13,7 +13,11 @@ This is a simple script that works around a defined "protocol" of commands. Addi
 `Volume Capacity,Volume;VolumeCapacity,H,R,2`
 `"@ | ConvertFrom-CSV`
 
-The above creates an array of 9 objects that represent available backup/restore command pairs. The Scope property allows simple filtering during backup and/or restore using a scope keyword. The MaximumIndex is used for commands that have an index. A MaximumIndex of -1 indicates there is no index used in the command.
+The above creates an array of 9 objects that represent available backup/restore command pairs. 
+
+The Scope property allows simple filtering during backup and/or restore using a scope keyword. 
+
+The MaximumIndex is used for commands that have an index. A MaximumIndex of -1 indicates there is no index used in the command.
 
 The Recipes restore command requires a hack as the GET command returns a few calculated fields that cannot be sent back in the SET command.
 
